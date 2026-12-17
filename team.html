@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Human Review and Generative Ai Errors — Brain.exe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="team.css" />
+</head>
+<body>
+
+  <!-- 1. Top Header Bar -->
+  <header class="top-bar">
+    <div class="loading-pill" aria-label="Brain.exe loading">
+      <span class="status-dot"></span>
+      <span class="loading-text">Brain.exe loading</span>
+      <span class="loading-dots" aria-hidden="true">
+        <span>.</span><span>.</span><span>.</span>
+      </span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Title Block (Full-width blended mountain entrance) -->
+    <section class="hero">
+      <img
+        src="mountain-hero.jpeg"
+        data-fallbacks="mountain-hero.jpeg,mountain-hero.png,mountain-hero.webp,mountain-hero.jpg.jpg,bg-mountain.jpg"
+        alt=""
+        aria-hidden="true"
+        class="hero-mountain-img"
+      />
+      <div class="hero-mountain-veil" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">Human Review and Generative AI Errors</h1>
+        <p class="hero-subtitle">
+          Evaluating how AI hallucinations occur and how human verification
+           improves accuracy
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. "OUR TEAM" 3D Orbital Showcase -->
+    <section class="team-section" id="teamSection" aria-labelledby="team-heading">
+      <div class="orbital-stage" id="orbitalStage" aria-roledescription="carousel">
+        <!-- Large centered "OUR TEAM" title behind the orbiting cards like the video -->
+        <h2 id="team-heading" class="orbital-center-title">OUR TEAM</h2>
+
+        <div class="orbital-track" id="orbitalTrack">
+
+          <!-- 1) Shahd -->
+          <article class="orbit-card" data-index="0" tabindex="0">
+            <div class="orbit-avatar-box">
+              <img
+                src="Shahd.png"
+                data-fallbacks="Shahd.jpg,Shahd.jpeg,Shahd.webp"
+                alt="Shahd - burgundy coat outfit"
+                class="orbit-avatar"
+              />
+            </div>
+            <span class="orbit-badge">01</span>
+            <h3 class="orbit-name">Shahd</h3>
+            <p class="orbit-question">
+              Why generative AI creates fabricated info and hallucinations?
+            </p>
+          </article>
+
+          <!-- 2) Habiba -->
+          <article class="orbit-card" data-index="1" tabindex="0">
+            <div class="orbit-avatar-box">
+              <img
+                src="Habiba.png"
+                data-fallbacks="Habiba.jpg,Habiba.jpeg,Habiba.webp"
+                alt="Habiba - plaid scarf outfit"
+                class="orbit-avatar"
+              />
+            </div>
+            <span class="orbit-badge">02</span>
+            <h3 class="orbit-name">Habiba</h3>
+            <p class="orbit-question">
+              What common AI errors appear in school research?
+            </p>
+          </article>
+
+          <!-- 3) Sama -->
+          <article class="orbit-card" data-index="2" tabindex="0">
+            <div class="orbit-avatar-box">
+              <img
+                src="Sama.png"
+                data-fallbacks="Sama.jpg,Sama.jpeg,Sama.webp"
+                alt="Sama - beige jacket outfit"
+                class="orbit-avatar"
+              />
+            </div>
+            <span class="orbit-badge">03</span>
+            <h3 class="orbit-name">Sama</h3>
+            <p class="orbit-question">
+              How human verification checks sources and reliability?
+            </p>
+          </article>
+
+          <!-- 4) Adam -->
+          <article class="orbit-card" data-index="3" tabindex="0">
+            <div class="orbit-avatar-box">
+              <img
+                src="Adam.png"
+                data-fallbacks="Adam.jpg,Adam.jpeg,Adam.webp"
+                alt="Adam - black hoodie outfit"
+                class="orbit-avatar"
+              />
+            </div>
+            <span class="orbit-badge">04</span>
+            <h3 class="orbit-name">Adam</h3>
+            <p class="orbit-question">
+              How error rates change before and after human review?
+            </p>
+          </article>
+
+          <!-- 5) Ayman -->
+          <article class="orbit-card" data-index="4" tabindex="0">
+            <div class="orbit-avatar-box">
+              <img
+                src="Ayman.png"
+                data-fallbacks="Ayman.jpg,Ayman.jpeg,Ayman.webp"
+                alt="Ayman - blue hoodie outfit"
+                class="orbit-avatar"
+              />
+            </div>
+            <span class="orbit-badge">05</span>
+            <h3 class="orbit-name">Ayman</h3>
+            <p class="orbit-question">
+              How far human review suffices and what limits remain?
+            </p>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Orbital Controls & Dots -->
+      <div class="orbital-controls">
+        <button type="button" class="orbit-nav-btn" id="prevOrbitBtn" aria-label="Previous team member">←</button>
+        <div class="orbit-dots" id="orbitDots" role="tablist" aria-label="Select team member">
+          <button type="button" class="orbit-dot is-selected" data-target="0" aria-label="Shahd"></button>
+          <button type="button" class="orbit-dot" data-target="1" aria-label="Habiba"></button>
+          <button type="button" class="orbit-dot" data-target="2" aria-label="Sama"></button>
+          <button type="button" class="orbit-dot" data-target="3" aria-label="Adam"></button>
+          <button type="button" class="orbit-dot" data-target="4" aria-label="Ayman"></button>
+        </div>
+        <button type="button" class="orbit-nav-btn" id="nextOrbitBtn" aria-label="Next team member">→</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4. Footer / Metadata Row -->
+  <footer class="footer-meta">
+    <div class="meta-container">
+      <div class="meta-item">
+        <span class="meta-label">Supervisor:</span>
+        <span class="meta-value">Mr. Ahmed Shamla</span>
+      </div>
+      <span class="meta-divider" aria-hidden="true">|</span>
+      <div class="meta-item">
+        <span class="meta-label">School:</span>
+        <span class="meta-value">Amar Ibn Yasser School</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="team.js"></script>
+</body>
+</html>
